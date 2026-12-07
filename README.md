@@ -1,135 +1,71 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,45:7F00FF,100:FF0080&height=220&section=header&text=Rasesh%20Varshney&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Systems%20Thinker&descSize=18&descAlignY=58" alt="Rasesh Varshney animated header" />
+<img src="assets/profile-hero.svg" width="100%" alt="Rasesh Varshney — full-stack engineer building thoughtful products and reliable systems" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=760&lines=Building+products+that+feel+effortless;Engineering+systems+that+scale;Turning+AI+ideas+into+real+experiences;Always+learning.+Always+shipping." alt="Animated typing introduction" />
-</a>
+<br />
 
-<img width="92%" src="https://raw.githubusercontent.com/rasesh13/rasesh13/main/assets/developer-orbit.svg" alt="Animated developer orbit" />
+**Full-stack developer working across product interfaces, backend architecture, and practical AI.**
 
-<p>
-  <a href="https://github.com/rasesh13?tab=followers"><img src="https://img.shields.io/github/followers/rasesh13?style=for-the-badge&logo=github&label=Followers&color=7F00FF" alt="GitHub followers" /></a>
-  <a href="https://github.com/rasesh13"><img src="https://komarev.com/ghpvc/?username=rasesh13&style=for-the-badge&color=00C9FF" alt="Profile views" /></a>
-</p>
+[Portfolio](https://my-protfolio-website-delta.vercel.app/) · [Explore my repositories](https://github.com/rasesh13?tab=repositories) · [Get in touch](mailto:raseshvarshney@gmail.com)
 
 </div>
 
-## `> whoami`
+---
 
-I am a full-stack developer focused on building **AI-powered products**, **scalable backend systems**, and **high-quality web experiences**. I enjoy taking ambitious ideas from a blank page to a deployed product—balancing engineering depth with thoughtful design.
+### Hi, I'm Rasesh.
 
-- 🤖 Building practical AI experiences that help people learn and create
-- ⚙️ Designing reliable APIs, data layers, and production-ready services
-- 🎨 Crafting fast, responsive interfaces with strong attention to detail
-- 🚀 Obsessed with shipping, measuring, learning, and improving
+I like the part of software engineering where a good idea meets the hard details: data ownership, failure paths, responsive interfaces, and the tests that keep a feature working after it ships. I build across the stack, from the first user flow to the API and persistence behind it.
 
-## Tech constellation
+My recent work spans **voice-based learning**, **multi-tenant backend design**, **accessible job-seeker tools**, and **marketplace workflows**. The repositories below show the implementation, not just the screenshots.
 
-<div align="center">
+## Selected work
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,fastapi,postgres,redis,tailwind,git,github,vercel&perline=7" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Redis, Tailwind CSS, Git, GitHub, and Vercel" />
+### 01 · [Atlas Platform Backend](https://github.com/rasesh13/atlas-platform-backend) <sub>BACKEND ARCHITECTURE</sub>
 
-</div>
+A modular TypeScript/Fastify foundation for multi-tenant applications. It includes rotating refresh sessions, organization boundaries, idempotent mutations, a transactional outbox, signed webhooks, observability, and PostgreSQL migrations. Redis is an optional accelerator; the database remains the source of truth.
 
-## Mission control
+<sub>TypeScript · Fastify · PostgreSQL · Redis · Drizzle · Docker</sub>
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🧠 THINK</h3>
-      <p>Product strategy<br/>System design<br/>AI-first workflows</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>⚡ BUILD</h3>
-      <p>Full-stack products<br/>Scalable APIs<br/>Delightful interfaces</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>🚀 SHIP</h3>
-      <p>Production quality<br/>Fast feedback loops<br/>Continuous improvement</p>
-    </td>
-  </tr>
-</table>
+### 02 · [EnglishAI — Pronunciation Coach](https://github.com/rasesh13/english-ai-pronunciation-coach) <sub>AI PRODUCT ENGINEERING</sub>
 
-## Featured builds
+A speech practice experience with streamed reference audio, recorded attempts, feedback, and recurring-mistake history. The interesting engineering problem is interruption safety: aborting requests and fencing late responses so old audio cannot play after a learner moves on.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗣️ AI Pronunciation Coach</h3>
-      <p>A free pronunciation coach with slow and natural speech, retry scoring, and recurring-mistake tracking.</p>
-      <p><strong>Next.js • React • TypeScript • Python • AI</strong></p>
-      <a href="https://github.com/rasesh13/english-ai-pronunciation-coach">Source</a> ·
-      <a href="https://english-ai-pronunciation-coach.vercel.app">Live experience</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏛️ Atlas Platform Backend</h3>
-      <p>A production-grade API foundation built for security, observability, performance, and growth.</p>
-      <p><strong>TypeScript • Fastify • PostgreSQL • Redis • Drizzle</strong></p>
-      <a href="https://github.com/rasesh13/atlas-platform-backend">Explore the architecture</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🥤 Coco Carvan</h3>
-      <p>A premium digital storefront for an Aligarh cold-cocoa brand, built as a polished modern web experience.</p>
-      <p><strong>Next.js • React • TypeScript • Tailwind CSS</strong></p>
-      <a href="https://github.com/rasesh13/cococarvan">Source</a> ·
-      <a href="https://cococarvan.vercel.app">Visit site</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌊 Marlin</h3>
-      <p>A TypeScript product experiment deployed to the web—part of an expanding portfolio of shipped ideas.</p>
-      <p><strong>TypeScript • Web Product Engineering</strong></p>
-      <a href="https://github.com/rasesh13/marlin">Source</a> ·
-      <a href="https://marlin-delta.vercel.app">Live experience</a>
-    </td>
-  </tr>
-</table>
+[Try the live experience](https://english-ai-pronunciation-coach.vercel.app/) · <sub>Next.js · React · FastAPI · Python · SQLite/PostgreSQL</sub>
 
-## Engineering signal
+### 03 · [BhashaHire](https://github.com/rasesh13/bhashahire) <sub>ACCESSIBLE PRODUCT DESIGN</sub>
+
+A voice-first career prototype for first-generation job seekers. It turns Hindi, English, or Hinglish introductions into an editable profile, applies deterministic eligibility rules to a bounded opportunity snapshot, then helps prepare a bilingual resume and interview pack. AI-assisted extraction is optional; eligibility stays explainable.
+
+[Explore the live prototype](https://bhashahire.vercel.app/) · <sub>Next.js · TypeScript · React · Tailwind CSS</sub>
+
+### 04 · [Workverse](https://github.com/rasesh13/freelance-project-axlero) <sub>FULL-STACK WORKFLOWS</sub>
+
+A client and freelancer workspace covering profiles, projects, proposals, contracts, messages, files, and a Kanban board. The React interface is backed by an Express API, JWT-based access control, and SQLite persistence. Billing and payment interactions are explicitly simulated.
+
+<sub>React · Vite · Express · SQLite · GitHub Actions</sub>
+
+## How I approach the work
+
+| Principle | In practice |
+| :-- | :-- |
+| **Make state truthful** | UI, API responses, and stored records should describe the same thing. |
+| **Design for failure** | Validate inputs, preserve ownership boundaries, and make fallback behavior visible. |
+| **Ship with evidence** | Tests, reproducible setup, and clear documentation matter as much as the happy path. |
+
+## Tools I reach for
+
+**Interfaces:** TypeScript, JavaScript, React, Next.js, Tailwind CSS<br />
+**Services and data:** Node.js, Fastify, Express, Python, FastAPI, PostgreSQL, SQLite, Redis<br />
+**Delivery:** Git, GitHub Actions, Docker, OpenAPI, Vercel
+
+---
 
 <div align="center">
 
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rasesh13&theme=tokyonight" alt="Rasesh's contribution profile" />
+**Have an interesting product or systems problem?**
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rasesh13&theme=tokyonight" alt="Rasesh's GitHub statistics" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rasesh13&theme=tokyonight" alt="Rasesh's top repository languages" />
+[Email me](mailto:raseshvarshney@gmail.com) · [See more work](https://github.com/rasesh13?tab=repositories)
 
-<img width="72%" src="https://streak-stats.demolab.com?user=rasesh13&theme=tokyonight&hide_border=true" alt="Rasesh's GitHub contribution streak" />
-
-</div>
-
-## Contribution arcade
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rasesh13/rasesh13/gh-pages/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rasesh13/rasesh13/gh-pages/github-contribution-grid-snake.svg" />
-  <img width="98%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/rasesh13/rasesh13/gh-pages/github-contribution-grid-snake.svg" />
-</picture>
-
-<sub>The snake redraws automatically every day from live contribution data.</sub>
-
-</div>
-
-## How I build
-
-```text
-Discover  →  Design  →  Prototype  →  Engineer  →  Test  →  Ship  →  Learn  ↻
-```
-
-> Great software is not just code that works. It is an experience people trust, enjoy, and return to.
-
-<div align="center">
-
-### Let’s build something people remember.
-
-<a href="https://github.com/rasesh13?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" />
-</a>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,50:7F00FF,100:00C9FF&height=120&section=footer&animation=fadeIn" alt="Animated footer" />
+<sub>Built to be read by humans. The code is in the repositories.</sub>
 
 </div>
